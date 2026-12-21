@@ -1,0 +1,8 @@
+# Input and generated EPUB editions are local reading files.
+*.epub
+
+# Local operating-system and Python artifacts.
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
