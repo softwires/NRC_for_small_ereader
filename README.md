@@ -9,8 +9,9 @@ The converter creates a direct chapter entry for each article, adds the newspape
 - macOS or Linux with `uv`
 - Python 3.12, launched by `uv`
 - Pandoc on `PATH` for normalizing source article markup
+- EPUBCheck (optional, for validating generated EPUBs)
 
-No third-party Python packages are required.
+No third-party Python packages are required. EPUBCheck is not needed to run the converter.
 
 ## Usage
 
